@@ -79,6 +79,8 @@ void APuzzleInteractable::OnPuzzleComplete()
 
 	used = true;
 
+	OnInteractionCompleted();
+
 	UE_LOG(LogTemp, Warning, TEXT("OnPuzzleComplete: %s spawnPod=%d showSelect=%d"),
 		*GetName(), bSpawnEscapePodOnComplete, bShowRoomSelectOnComplete);
 
