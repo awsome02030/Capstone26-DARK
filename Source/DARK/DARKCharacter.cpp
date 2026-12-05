@@ -268,6 +268,12 @@ void ADARKCharacter::DoJumpEnd()
 	StopJumping();
 }
 
+void ADARKCharacter::RestoreFullOxygen()
+{
+	Oxygen = 100.0f;
+	UpdateLowOxygenAudio();
+}
+
 void ADARKCharacter::Tick(float DeltaTime)
 {
 	Super::Tick(DeltaTime);

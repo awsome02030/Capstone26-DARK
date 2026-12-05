@@ -250,6 +250,9 @@ public:
     UFUNCTION(BlueprintCallable)
     void ChangeOxygenRate(float rate);
 
+    UFUNCTION(BlueprintCallable, Category = "Oxygen")
+    void RestoreFullOxygen();
+
     UPROPERTY(BlueprintReadWrite, EditAnywhere, Category = "Oxygen")
     bool bLethalGasActive = false;
 
