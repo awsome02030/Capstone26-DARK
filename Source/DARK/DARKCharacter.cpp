@@ -782,6 +782,7 @@ void ADARKCharacter::OxygenCountdown()
 
 	if (Oxygen == 0) {
 		ChangeOxygenRate(0);
+		PlayOxygenDeathSound();
 		TakeDamagePlayer(MaxHealth);
 	}
 }

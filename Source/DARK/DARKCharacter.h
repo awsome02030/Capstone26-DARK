@@ -210,6 +210,9 @@ public:
     UFUNCTION(BlueprintCallable)
     void Die();
 
+    UFUNCTION(BlueprintImplementableEvent, Category = "Audio")
+    void PlayOxygenDeathSound();
+
     UFUNCTION(BlueprintImplementableEvent)
     void OnPlayerRespawned();
 
