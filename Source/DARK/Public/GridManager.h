@@ -11,14 +11,12 @@ enum class ERoomType : uint8
 {
     None UMETA(DisplayName = "None"),
     Laboratory,
-    Equation,
     Security,
     CommunicationHub,
     CargoMaintenance,
-    FusionReactor,
     Haunt,
     EscapePods,
-    TestVertical
+    OxygenGarden
 };
 
 UENUM(BlueprintType)
